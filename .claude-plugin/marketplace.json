@@ -18,7 +18,7 @@
     },
     {
       "name": "cad-drawing-local",
-      "description": "Query, render and edit DWG and DXF drawings on your own machine. No AutoCAD, Docker or Python required.",
+      "description": "Query, edit and render DWG and DXF drawings locally: entities, layers, layouts, blocks, SVG and PNG output.",
       "source": { "source": "github", "repo": "dimitrovakulenko/cad-drawing-claude-plugin" }
     },
     {
