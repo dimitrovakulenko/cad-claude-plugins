@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cad-drawing": {
+      "type": "http",
+      "url": "https://cad-drawing.dmytro-prototypes.net/mcp"
+    }
+  }
+}

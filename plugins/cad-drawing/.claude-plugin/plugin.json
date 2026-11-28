@@ -1,0 +1,13 @@
+{
+  "name": "cad-drawing",
+  "displayName": "CAD Drawing",
+  "version": "0.2.13",
+  "description": "Query, render and edit DWG drawings on the hosted Drawing service. Nothing runs on your machine; sign in through the browser on first use.",
+  "author": {
+    "name": "Dmytro Vakulenko",
+    "url": "https://dmytro-prototypes.net/products/drawing-mcp-server"
+  },
+  "homepage": "https://dmytro-prototypes.net/products/drawing-mcp-server",
+  "repository": "https://github.com/dimitrovakulenko/claude-plugins",
+  "keywords": ["dwg", "dxf", "cad", "drawing", "render"]
+}

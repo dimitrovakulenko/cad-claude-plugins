@@ -1,0 +1,30 @@
+{
+  "name": "dmytro-prototypes",
+  "owner": {
+    "name": "Dmytro Vakulenko",
+    "url": "https://dmytro-prototypes.net"
+  },
+  "description": "CAD tools for Claude: drive AutoCAD, and read, render and edit DWG drawings with or without it.",
+  "plugins": [
+    {
+      "name": "cad-control",
+      "description": "Drive a live AutoCAD session: query and edit the drawing database, run commands and AutoLISP, plot to PDF.",
+      "source": { "source": "github", "repo": "dimitrovakulenko/cad-control-claude-plugin" }
+    },
+    {
+      "name": "cad-drawing",
+      "description": "Query, render and edit DWG drawings on the hosted service. Nothing to install; sign in on first use.",
+      "source": "./plugins/cad-drawing"
+    },
+    {
+      "name": "cad-drawing-local",
+      "description": "Query, render and edit DWG and DXF drawings on your own machine. No AutoCAD, Docker or Python required.",
+      "source": { "source": "github", "repo": "dimitrovakulenko/cad-drawing-claude-plugin" }
+    },
+    {
+      "name": "dwg-mcp-server",
+      "description": "Read-only access to local DWG and DXF drawings.",
+      "source": { "source": "git-subdir", "url": "dimitrovakulenko/dwg-mcp-server", "path": "claude-plugin" }
+    }
+  ]
+}
